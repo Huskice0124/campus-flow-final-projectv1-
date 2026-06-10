@@ -1,0 +1,6 @@
+{
+  "name": "Campus Flow",
+  "description": "大學生讀書與工作效率整合工具 - 一站式整合課表、行事曆、待辦事項與打工薪資追蹤，並配有 AI 學習助理與筆記本。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
